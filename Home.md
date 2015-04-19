@@ -8,6 +8,8 @@ What we need first:
 
 [How to install AllMyData_Tahoe_Lafs 1.10.0 on Windows 7 bit 32](http://winlafs.github.io/WinLAFS-Knowledge-Base/index2.html)
 
+[How to install AllMyData_Tahoe_Lafs 1.10.0 on Windows 7 Home Premium 64 bit](http://winlafs.github.io/WinLAFS-Knowledge-Base/index3.html)
+
 [Dependencies-List-of-Tahoe-LAFS](http://winlafs.github.io/WinLAFS-Knowledge-Base/index.html)
 
 

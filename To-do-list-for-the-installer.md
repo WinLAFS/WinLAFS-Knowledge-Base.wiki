@@ -1,34 +1,35 @@
-### To do list for the installer
+# To do list for the installer
 
 ## decide 
 
 Big installer double (Dessert island build) for both win32/win64 (whale) (45mb zipped)
-# or
+### or
 Big installer single (Dessert island build) for win32 (dolphin) (23mb zipped)
-# and
+### and
 Big installer single(Dessert island build) for win64 (orca) (23mb zipped)
 
-# else
+### else
 
 small installer double (web down loader) for both win32/win64 (shoehorn) (10mb zipped)
 
 ## Whale family:
 
-# Pro:
+### Pro:
 faster installation
 dessert island possibility if something goes wrong (unexpected downloads)
 
-# con:
+### con:
 size
 
 
 ## shoehorn:
 
-# Pro:
+### Pro:
 size
-can hide the Whale family for support
 
-# con:
+(can hide the Whale family for support)
+
+### con:
 installation and download need longer (transport of 15 versus 1 file)
 (people like to hear and see the slave still works for them, 
 but not too much information, how about some humming output ?)

@@ -6,7 +6,9 @@ Installer for Windows:
 
 What we need first:
 
+[Dependencies-List-of-Tahoe-LAFS](http://winlafs.github.io/WinLAFS-Knowledge-Base/index2.html)
 [Dependencies-List-of-Tahoe-LAFS](http://winlafs.github.io/WinLAFS-Knowledge-Base/index.html)
+
 
 
 WinLAFS-Knowledge-Base for User

@@ -1,7 +1,8 @@
 # To do list for the installer
 
-## decide 
-
+## possible flavors
+All in one Big installer double (Dessert island build) for both win32/win64 including compiler (Physeter)
+###  
 Big installer double (Dessert island build) for both win32/win64 (whale) (45mb zipped)
 ### or
 Big installer single (Dessert island build) for win32 (dolphin) (23mb zipped)

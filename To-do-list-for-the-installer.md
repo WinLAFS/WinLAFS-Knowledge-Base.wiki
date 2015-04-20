@@ -49,7 +49,7 @@ way too much for user
 
 ####Discussion what is needed for shoehorn:
 * script for the installer (grid in a box (solitaire) preconfiguration) (webgui link) (ftpgui link)
-* start and test script for the installer (.bat)
+* start and test script for the installer (.bat ?)
 * integration of python is installers business
 * setuptools for older python versions ? (versus download https://bootstrap.pypa.io/ez_setup.py)
 

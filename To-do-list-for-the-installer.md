@@ -40,10 +40,11 @@ but not too much information, how about some humming output ?)
 [dependencies list for the Whale family](http://winlafs.github.io/WinLAFS-Knowledge-Base/index.html)
 
 ##Physeter:
-Pro:
+###Pro:
 toolbox for developer:
 (example refresh EGGs)
-con:
+
+###con:
 way too much for user
 
 ####Discussion what is needed for shoehorn:

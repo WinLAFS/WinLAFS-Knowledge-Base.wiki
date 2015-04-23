@@ -12,6 +12,9 @@ What we need first:
 
 [Dependencies-List-of-Tahoe-LAFS](http://winlafs.github.io/WinLAFS-Knowledge-Base/index.html)
 
+[Building Python EGGs on Windows 7 bit 64](http://winlafs.github.io/WinLAFS-Knowledge-Base/index4.html)
+
+
 
 
 WinLAFS-Knowledge-Base for User

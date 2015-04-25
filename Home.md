@@ -10,7 +10,7 @@ What we need first:
 
 [How to install AllMyData_Tahoe_Lafs 1.10.0 on Windows 7 Home Premium 64 bit](http://winlafs.github.io/WinLAFS-Knowledge-Base/index3.html)
 
-[Dependencies-List-of-Tahoe-LAFS](http://winlafs.github.io/WinLAFS-Knowledge-Base/index.html)
+[Dependencies-List-of-Tahoe-LAFS](http://winlafs.github.io/WinLAFS-Knowledge-Base/index1.html)
 
 [Building Python EGGs on Windows 7 bit 64](http://winlafs.github.io/WinLAFS-Knowledge-Base/index4.html)
 

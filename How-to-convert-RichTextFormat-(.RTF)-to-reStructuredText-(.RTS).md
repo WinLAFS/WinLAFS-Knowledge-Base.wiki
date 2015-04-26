@@ -1,4 +1,4 @@
-           How to convert RTF (RichTextFormat) to RTS (reStructuredText)
+How to convert RichTextFormat (.RTF) to reStructuredText (.RTS)
 
 
             how do RTF to RST: 

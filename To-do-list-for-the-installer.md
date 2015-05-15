@@ -11,6 +11,8 @@ Big installer single (Dessert island build) for win32 (dolphin) (23mb zipped)
 ### and
 Big installer single(Dessert island build) for win64 (orca) (23mb zipped)
 
+* suppress downloads and imports from pypi and python
+
 ### else
 
 small installer double (web down loader) for both win32/win64 (shoehorn) (10mb zipped)

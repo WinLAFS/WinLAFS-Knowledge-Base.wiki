@@ -64,14 +64,14 @@ obsoletes:
  (only for 1.10.0 tests pre installation of)
 * (Twisted-13.0.0. and pywin32-217.)
 [this point is obsolete because of the _auto_deps.py in the WinLAFS-FirstAidKit-v1.10.0a ]
------------------------
+
 * self compiled  pyOpenSSL-0.13.1-1.0.2a-win32-py2.7.egg (with newest SSL) (test the egg !)
 * and            pyOpenSSL-0.13.1-1.0.2a-win64-py2.7.egg (with newest SSL) (install test partially executed)
 [this point is obsolete because it is now download able at
 https://tahoe-lafs.org/source/tahoe-lafs/deps/tahoe-lafs-dep-eggs/README.html ]
 
 * or ready egenix.EGGs 
-(actual versions nr.0.13.8 is incompatible with the install script, the compatible is to old)
+(actual versions nr.0.13.8 )
 [ it is still usable the actual version must be renamed to
  pyOpenSSL-0.13.1-py2.7-win32.egg
  pyOpenSSL-0.13.1-py2.7-win64.egg ]

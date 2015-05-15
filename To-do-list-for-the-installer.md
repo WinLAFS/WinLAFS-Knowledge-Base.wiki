@@ -75,4 +75,3 @@ https://tahoe-lafs.org/source/tahoe-lafs/deps/tahoe-lafs-dep-eggs/README.html ]
 [ it is still usable the actual version must be renamed to
  pyOpenSSL-0.13.1-py2.7-win32.egg
  pyOpenSSL-0.13.1-py2.7-win64.egg ]
--------------------------

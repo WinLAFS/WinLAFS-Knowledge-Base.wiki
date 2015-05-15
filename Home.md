@@ -14,7 +14,7 @@ What we need first:
 
 [Building Python EGGs on Windows 7 bit 64](http://winlafs.github.io/WinLAFS-Knowledge-Base/index4.html)
 
-
+[WinLAFS-FirstAidKit-v1.10.0a](https://github.com/WinLAFS/WinLAFS-FirstAidKit-v1.10.0a)
 
 
 WinLAFS-Knowledge-Base for User

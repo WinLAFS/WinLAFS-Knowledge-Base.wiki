@@ -19,4 +19,7 @@ What we need first:
 
 WinLAFS-Knowledge-Base for User
 
+[Use the WinLAFS-FirstAidKit-v1.10.0a](https://github.com/WinLAFS/WinLAFS-FirstAidKit-v1.10.0a)
+this will allow you to install tahoe-lafs as intended in the 
+[quickstart.rst](https://tahoe-lafs.org/trac/tahoe-lafs/browser/trunk/docs/quickstart.rst)
 

@@ -47,21 +47,32 @@ toolbox for developer:
 ###con:
 way too much for user
 
-####Discussion what is needed for shoehorn:
-* script for the installer (grid in a box (solitaire) preconfiguration) (webgui link) (ftpgui link)
-* start and test script for the installer (.bat ?)
-* integration of python is installers business
-* setuptools for older python versions ? (versus download https://bootstrap.pypa.io/ez_setup.py)
+-------------------
 
+####Discussion what is needed for shoehorn:
+* script for the installer nsis/pynsist
+* start and test script for the thahoe-installer (.bat ?)
+* integration of python is installers business
+* we need the right _auto_deps.py 
+[ https://github.com/WinLAFS/WinLAFS-FirstAidKit-v1.10.0a this is for the prototype using 1.10.0 ]
+
+* setuptools for older python versions ? (versus download https://bootstrap.pypa.io/ez_setup.py)
+* script for the installer (grid in a box (solitaire) preconfiguration) (webgui link) (ftpgui link)
+
+obsoletes:
+----------------------
+ (only for 1.10.0 tests pre installation of)
+* (Twisted-13.0.0. and pywin32-217.)
+[this point is obsolete because of the _auto_deps.py in the WinLAFS-FirstAidKit-v1.10.0a ]
+-----------------------
 * self compiled  pyOpenSSL-0.13.1-1.0.2a-win32-py2.7.egg (with newest SSL) (test the egg !)
 * and            pyOpenSSL-0.13.1-1.0.2a-win64-py2.7.egg (with newest SSL) (install test partially executed)
+[this point is obsolete because it is now download able at
+https://tahoe-lafs.org/source/tahoe-lafs/deps/tahoe-lafs-dep-eggs/README.html ]
 
 * or ready egenix.EGGs 
 (actual versions nr.0.13.8 is incompatible with the install script, the compatible is to old)
-
- (only for 1.10.0 tests pre installation of)
-* (Twisted-13.0.0. and pywin32-217.)
-
-
-
-
+[ it is still usable the actual version must be renamed to
+ pyOpenSSL-0.13.1-py2.7-win32.egg
+ pyOpenSSL-0.13.1-py2.7-win64.egg ]
+-------------------------
